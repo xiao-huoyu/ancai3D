@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "campus": "安徽财经大学（龙湖东校区）",
+    "version": "2026-12-21-board-ru",
+    "coordinate_system": {
+      "type": "Local ENU (Right-Handed Three.js)",
+      "origin_wgs84": { "lat": 32.907473, "lng": 117.418800 },
+      "scale": { "kx_meters_per_deg_lng": 93458.6, "kz_meters_per_deg_lat": 111320.0 },
+      "axes": { "+X": "East", "+Y": "Up", "-Z": "North", "+Z": "South" },
+      "bbox_meters": { "minX": -370.1, "maxX": 367.2, "minZ": -567.6, "maxZ": 506.3 }
+    },
+    "attribution": "© OpenStreetMap contributors + 官方校园平面图核对（非官方示意版，位置持续校准中）",
+    "coverage": {
+      "located_landmarks": 30,
+      "pending_landmarks": 3,
+      "osm_named_buildings": 25
+    }
+  },
+  "located_landmarks": [
+    { "id": "west_gate", "name": "西门", "aliases": ["西大门"], "category": "校门", "pos": [-317.0, 44.8], "size_hint": [18, 8, 24], "source": "official_map+osm_road" },
+    { "id": "south_gate", "name": "南门", "aliases": [], "category": "校门", "pos": [39.0, 506.3], "size_hint": [26, 8, 12], "source": "official_map+osm_road" },
+    { "id": "east_gate", "name": "东门", "aliases": ["财大东门"], "category": "校门", "pos": [305.5, -329.6], "size_hint": [14, 7, 20], "source": "official_map+osm_road" },
+    { "id": "ceremony_plaza", "name": "礼仪广场", "aliases": [], "category": "景观广场", "pos": [39.0, 415.0], "size_hint": [56, 0.3, 86], "source": "official_map+osm_road" },
+    { "id": "mingde", "name": "明德楼", "aliases": [], "category": "教学楼", "pos": [39.0, 302.0], "size_hint": [90, 22, 34], "source": "official_map+schematic", "note": "双翼对称教学楼，已避开明湖南岸(z=244)" },
+    { "id": "shensi", "name": "慎思楼", "aliases": [], "category": "教学楼", "pos": [-112.0, -48.0], "size_hint": [54, 20, 36], "source": "official_map+schematic" },
+    { "id": "guangxue", "name": "广学楼", "aliases": [], "category": "教学楼", "pos": [-122.0, 145.0], "size_hint": [54, 20, 36], "source": "official_map+schematic" },
+    { "id": "boya", "name": "博雅楼", "aliases": [], "category": "教学楼", "pos": [-25.0, -143.8], "osm_building_idx": 23, "size_hint": [76, 22, 58], "source": "official_map+osm_polygon" },
+    { "id": "bowen", "name": "博文楼", "aliases": [], "category": "教学楼", "pos": [82.0, -142.0], "size_hint": [54, 22, 38], "source": "official_map" },
+    { "id": "yishu", "name": "艺术楼", "aliases": [], "category": "教学楼", "pos": [155.8, -59.3], "osm_building_idx": 1, "size_hint": [45, 20, 67], "source": "official_map+osm_polygon" },
+    { "id": "qiuzhen", "name": "求真楼（实验实训中心大楼）", "aliases": ["求真楼", "实验实训中心大楼", "校史馆", "安徽财经大学校史馆"], "category": "实验楼", "pos": [-170.0, 418.0], "size_hint": [68, 22, 56], "source": "official_map+schematic" },
+    { "id": "duxing", "name": "笃行楼（平面图标实训楼）", "aliases": ["笃行楼", "实训楼"], "category": "实验楼", "pos": [168.0, 222.0], "size_hint": [54, 20, 36], "source": "official_map+schematic", "note": "位于明湖东岸干地，避免入湖" },
+    { "id": "office_1", "name": "1号办公楼", "aliases": ["1号行政楼", "一号办公楼", "一号行政楼"], "category": "行政办公", "pos": [-248.0, 145.0], "size_hint": [46, 20.95, 34], "source": "campus_board+user_photo+schematic" },
+    { "id": "office_2", "name": "2号办公楼（2号行政楼）", "aliases": ["2号行政楼", "2号办公楼"], "category": "行政办公", "pos": [44.0, -472.0], "size_hint": [52, 20, 30], "source": "official_map+osm_road" },
+    { "id": "library", "name": "东校区图书馆", "aliases": ["图书馆"], "category": "图书馆", "pos": [41.3, 44.7], "size_hint": [68, 30, 56], "source": "official_map+osm_road", "note": "核心地标，居西门主路与南门中轴交汇处" },
+    { "id": "nanyuan_dorm", "name": "南苑学生宿舍（1-6栋）", "aliases": ["南苑", "南苑学生公寓"], "category": "宿舍", "pos": [225.0, 428.0], "size_hint": [110, 18, 95], "source": "official_map+schematic" },
+    { "id": "beiyuan_dorm", "name": "北苑学生宿舍（1-20栋）", "aliases": ["北苑", "北苑学生公寓"], "category": "宿舍", "pos": [20.0, -375.0], "source": "official_map+osm_polygon", "note": "直接拉伸 OSM 北部 21 栋轮廓，勿叠放重复方盒" },
+    { "id": "beiyuan_canteen", "name": "北苑食堂", "aliases": ["北园食堂"], "category": "食堂", "pos": [113.7, -268.2], "osm_building_idx": 25, "source": "official_map+osm_polygon" },
+    { "id": "nanyuan_canteen", "name": "南苑食堂", "aliases": ["新食堂"], "category": "食堂", "pos": [279.2, 334.3], "osm_building_idx": 24, "source": "osm" },
+    { "id": "gym", "name": "体育馆", "aliases": [], "category": "体育", "pos": [-239.2, -64.9], "source": "osm" },
+    { "id": "west_stadium", "name": "西体育场", "aliases": ["西操场", "财大体育场"], "category": "体育", "pos": [-210.3, -432.9], "source": "osm" },
+    { "id": "east_stadium", "name": "东操场", "aliases": ["东体育场"], "category": "体育", "pos": [278.7, 130.4], "size_hint": [96, 1, 150], "source": "official_map+schematic" },
+    { "id": "east_basketball", "name": "篮球场群（东侧20片）", "aliases": ["东篮球场"], "category": "体育", "pos": [278.2, -64.8], "source": "osm" },
+    { "id": "west_tennis", "name": "网球场（5片）", "aliases": [], "category": "体育", "pos": [-230.1, -199.5], "source": "osm" },
+    { "id": "minghu", "name": "明湖", "aliases": [], "category": "景观广场", "pos": [35.9, 191.1], "source": "osm" },
+    { "id": "hospital", "name": "校医院（待核现址）", "aliases": [], "category": "生活服务", "pos": [13.3, -492.4], "size_hint": [30, 12, 20], "source": "schematic", "note": "需确认是否位于2号办公楼一楼" },
+    { "id": "hongde", "name": "弘德楼", "aliases": ["产学研创新实践基地", "计算机与信息工程学院"], "category": "教学楼", "pos": [-282, 414], "size_hint": [76, 21, 84], "source": "campus_board+photos+schematic", "note": "图例P的学院名与弘德楼四楼的现场指示牌相符，楼角及高度估算" },
+    { "id": "qingchun_market", "name": "青春市集（西门对面）", "aliases": ["小吃街"], "category": "校外", "pos": [-365.0, 44.8], "size_hint": [40, 6, 160], "source": "official_map_ref" },
+    { "id": "boxue_plaza", "name": "博学广场", "aliases": ["博学", "博学广场 R", "R 广场"], "category": "景观广场", "pos": [-87, 44.7], "source": "campus_board+photos+schematic", "note": "R 西门与图书馆之间，站在奇石以东朝向图书馆。" },
+    { "id": "riyue_bridge", "name": "日月桥", "aliases": ["日月", "明湖石桥", "日月桥 U"], "category": "景观广场", "pos": [40, 199.5], "source": "campus_board+schematic", "note": "U 明湖中央石桥，桥面中间，两列花池之间。" }
+  ],
+  "pending_audit": [
+    { "name": "南苑报告厅", "category": "展馆报告厅", "reason": "官方平面图未单标，疑似就在南苑食堂四楼" },
+    { "name": "西广场", "category": "景观广场", "reason": "官方平面图未写名称，疑似在西门正内侧" },
+    { "name": "快递服务中心", "category": "生活服务", "reason": "官方平面图未标，待确认位置（或是否北苑两处小楼之一）" }
+  ],
+  "osm_building_mapping": {
+    "1": "艺术楼",
+    "2": "宿舍4栋(北缘蓝标)",
+    "3": "宿舍3栋(北缘蓝标)",
+    "4": "宿舍2栋(北缘蓝标)",
+    "5": "宿舍1栋(北缘蓝标)",
+    "6": "北苑5栋",
+    "7": "北苑18栋",
+    "8": "北苑12栋",
+    "9": "北苑6栋",
+    "10": "北苑3栋",
+    "11": "北苑4栋",
+    "12": "北苑14栋",
+    "13": "北苑7栋",
+    "14": "北苑8栋",
+    "15": "北苑20栋",
+    "16": "北苑19栋",
+    "17": "北苑13栋",
+    "18": "北苑17/11栋",
+    "19": "北苑16/10栋",
+    "20": "北苑15/9栋",
+    "21": "北苑1栋",
+    "22": "北苑2栋",
+    "23": "博雅楼(轮廓)",
+    "24": "南苑食堂",
+    "25": "北苑食堂"
+  }
+}
