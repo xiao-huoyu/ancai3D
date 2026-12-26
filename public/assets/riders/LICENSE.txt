@@ -1,0 +1,9 @@
+People and bicycle
+The four people and the green campus bicycle were supplied by the owner of this project.
+The skeletons, skin weights and motions were made for it.
+
+Motion data
+The walk, the run, the swing of the arms and the jumps follow recordings from the CMU
+Graphics Lab Motion Capture Database (subjects 35, 02, 13, 16, 56, 91, 108 and 127):
+The data used in this project was obtained from mocap.cs.cmu.edu.
+The database was created with funding from NSF EIA-0196217.
