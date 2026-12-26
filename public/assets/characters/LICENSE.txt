@@ -1,0 +1,12 @@
+Quaternius — Ultimate Modular Men (February 2022) and Ultimate Modular Women (April 2022)
+CC0 1.0 Universal, Public Domain Dedication
+https://creativecommons.org/publicdomain/zero/1.0/
+https://quaternius.com/packs/ultimatemodularcharacters.html
+https://quaternius.com/packs/ultimatemodularwomen.html
+
+Character files are derived from the animated glTF releases in Individual Characters/glTF.
+Mirror: https://github.com/agentkaerf/FreeModels/tree/db3df04d1e4714298a09510b26fb6de6645138a2
+Male: Suit, Casual_Hoodie, Casual_2. Female: Suit, Casual.
+Local modifications: removed the accessory and unused animation data, retained Idle, Walk and Run, repacked as GLB.
+Female winter is derived from Female Suit with a new skinned quilted coat, scarf, knit hat and trim.
+Original Quaternius source model and animations are CC0 1.0.
