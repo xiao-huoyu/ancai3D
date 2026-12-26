@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#364d6a" />
+    <link rel="icon" href="./frost.svg" type="image/svg+xml" />
+    <title>ancai3D · 雪落安财 · 安徽财经大学龙湖东校区 3D 导览</title>
+  </head>
+  <body>
+    <canvas tabindex="-1" id="view" aria-label="安徽财经大学龙湖东校区冬日漫游"></canvas>
+    <div id="hud"></div>
+    <section id="graphics-notice" hidden role="alert">
+      <img src="./frost.svg" width="44" height="44" alt="" />
+      <h1>雪落安财</h1>
+      <p>场景需要 WebGL 2。请启用浏览器的硬件加速，或换用支持 WebGL 2 的浏览器。</p>
+      <button class="glass">重新加载</button>
+    </section>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "name": "ancai3d",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "playwright test",
+    "test:core": "playwright test arrival.spec.ts frame-loop.spec.ts lake.spec.ts layout.spec.ts look.spec.ts models.spec.ts planting.spec.ts"
+  },
+  "dependencies": {
+    "lucide": "1.94.0",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/three": "0.187.0",
+    "typescript": "~5.9.3",
+    "vite": "8.4.4"
+  },
+  "description": "ancai3D · 安徽财经大学龙湖东校区 3D 导览（非官方，仅限非商业使用）",
+  "license": "SEE LICENSE IN LICENSE"
+}
