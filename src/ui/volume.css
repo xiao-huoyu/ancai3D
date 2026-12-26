@@ -1,0 +1,70 @@
+.ambient-pair {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.ambient-button, #kittens .ambient-button {
+  display: inline-flex;
+  gap: 6px;
+  height: var(--diam);
+  min-width: var(--diam);
+  padding: 0 12px;
+  border-radius: 25px;
+  color: #fff;
+  font: 600 13px/1 system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.ambient-button span { min-width: 34px }
+.ambient-button svg, #kittens .ambient-button svg { width: 19px; height: 19px }
+#kittens .ambient-pair { --diam: 45px }
+#kittens .ambient-button[aria-expanded=true] { background: #e2f3ffe8; color: #264c6d }
+#ambient-menu {
+  position: fixed;
+  z-index: 11;
+  pointer-events: auto;
+  width: min(278px, 100vw - 20px);
+  max-height: calc(100dvh - 20px);
+  overflow: auto;
+  color: #f6fbff;
+  border: 1px solid #fff6;
+  border-radius: 21px;
+  padding: 10px 14px 12px;
+  background: linear-gradient(125deg,#29465ff5,#20384fed);
+  box-shadow: 0 8px 32px #071e3545, inset 0 1px #fff1;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+#ambient-menu .vol-heading, #ambient-menu label, #ambient-menu .vol-controls,
+#ambient-menu .vol-note { display: flex; align-items: center; gap: 9px }
+#ambient-menu label { font-weight: 600; font-size: 15px }
+#ambient-menu output { font-size: 14px; font-weight: 600; color: #cdeaff }
+#ambient-menu button { width: 40px; height: 40px; border-radius: 50%; flex-shrink: 0 }
+#ambient-menu #ambient-close { margin: -4px -5px -4px auto }
+#ambient-menu button svg { width: 18px; height: 18px }
+#ambient-menu .vol-controls { margin: 7px 0 3px; gap: 10px }
+#ambient-menu .vol-controls button { background: #fff2 }
+#ambient-menu .vol-controls button:disabled { opacity: .42 }
+#ambient-menu button:enabled:hover { background: #ffffff30 }
+#ambient-menu input { margin: 0; min-width: 0; width: 100%; height: 42px; touch-action: none; accent-color: #c9edff }
+#ambient-menu .vol-note { min-height: 30px; font-size: 12px; color:#d4e6f4 }
+#ambient-menu #ambient-on { border-radius: 15px; width: auto; height: 32px; margin-left: auto; padding: 0 12px; color: #183854; background: #dcf0ff; font-weight: 600 }
+@media (max-width: 1120px), (pointer: coarse) {
+  .right-tools .ambient-button { padding: 0; width: var(--diam) }
+  .right-tools .ambient-button span { display:none }
+}
+@media (max-width: 790px), (pointer: coarse) {
+  .right-tools .ambient-pair { width: var(--diam); justify-content: flex-end }
+  .ambient-pair button { flex-shrink: 0 }
+}
+@media (max-width: 510px), (max-height: 430px) {
+  #kittens .ambient-button { width: var(--diam); padding: 0 }
+  #kittens .ambient-button span { display:none }
+}
+@media (max-width: 382px) {
+  #kittens .cat-title #cat-area { left: calc(50% - 24px); padding: 0 11px; gap: 5px }
+}
+@media (max-width: 344px) {
+  #kittens .cat-title #cat-area svg:first-child {display:none}
+  #kittens .cat-title #cat-area { padding: 0 9px }
+}
